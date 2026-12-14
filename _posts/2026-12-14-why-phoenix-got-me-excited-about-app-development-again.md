@@ -93,3 +93,5 @@ This doesn't mean I plan to use Phoenix LiveView for every project. Here are a f
 - For systems where offline use is essential, a client/server approach is likely more natural than LiveView's server-driven paradigm.
 - If I had a mobile need that was pressing and I had no way to meet it with web tech, I might build it with native mobile technologies.
 - If I was working on a system that needed the highest chance of the code continuing the longest with minimal changes or chance of necessary rewrites, I would probably assemble it from small stable libraries instead of building on a framework. This would probably entail a separate client and server.
+
+*HT to [Mike Zornek](https://mikezornek.com/) for meeting with me to talk through my questions about Phoenix as I was trying it out!*
