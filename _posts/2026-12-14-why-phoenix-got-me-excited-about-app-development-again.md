@@ -30,7 +30,9 @@ Because of that, for user experience it’s important to have a rich user interf
 
 ## Simple UI Programming Model
 
-The code I write to make LiveView interfaces is straightforward. All UI logic is in a simple declarative `render()` function, unlike imperative approaches like "just use the platform" vanilla JS and Apple's UIKit. It avoids some of the complexities of the React ecosystem, like the `useEffect()` hook being confusing and (I've heard) Next.js's RSC API being a confusing mental model.
+The code I write to make LiveView interfaces is straightforward. All UI logic is in a simple declarative `render()` function, unlike imperative approaches like "just use the platform" vanilla JS and Apple's UIKit.
+
+It avoids some of the complexities of frontend JS frameworks in general. To give a few examples of these, in React the `useEffect()` hook has caused a lot of confusion, and (I've heard) Next.js's RSC API is difficult to work with. Apparently I'm not the only one who feels this way about frontend JS frameworks, either: in the State of JS 2026 survey, the top [front-end frameworks pain point](https://share.devographics.com/share/prerendered?localeId=en-US&surveyId=state_of_js&editionId=js2026&blockId=front_end_frameworks_pain_points&params=&sectionId=libraries&subSectionId=front_end_frameworks) and [meta-frameworks pain point](https://share.devographics.com/share/prerendered?localeId=en-US&surveyId=state_of_js&editionId=js2026&blockId=meta_frameworks_pain_points&params=&sectionId=libraries&subSectionId=meta_frameworks) were both "cognitive overload."
 
 I haven't worked extensively with [Ruby on Rails' Turbo](https://guides.rubyonrails.org/working_with_javascript_in_rails.html#turbo), but when I did, it seemed like it was a mix of separate approaches for different uses like page interactivity, form validation and submission, and navigation. By contrast, LiveView feels to me like it has a more unified programming model for all of those cases.
 
